@@ -23,3 +23,7 @@ assets/*.md
 crew/
 venv/
 env/
+
+# Other agent scripts (not part of this project)
+currencyconverteragent.py
+SocialAgent.py
