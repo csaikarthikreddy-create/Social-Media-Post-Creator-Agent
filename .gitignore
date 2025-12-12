@@ -1,1 +1,25 @@
 .env
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Generated output files
+output/
+
+# Scraped blog content (can be regenerated)
+assets/*.md
+!assets/example_*.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual environment (if you have one)
+crew/
+venv/
+env/

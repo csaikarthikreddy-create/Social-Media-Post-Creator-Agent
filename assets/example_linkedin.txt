@@ -1,0 +1,23 @@
+Example LinkedIn Post Writing Style:
+
+Write professional, engaging LinkedIn posts that:
+- Start with a compelling hook (often a question or bold statement)
+- Use clear, concise paragraphs
+- Include relevant technical details but keep them accessible
+- End with a call to action or key takeaway
+- Use strategic line breaks for readability
+- Include 3-5 relevant hashtags at the end
+
+Example:
+🚀 Just launched a new feature that reduces API response time by 40%.
+
+After analyzing our system bottlenecks, we discovered that... [explanation]
+
+The key improvements include:
+- Optimized database queries
+- Implemented caching layer
+- Reduced payload sizes
+
+This means faster experiences for our users and lower infrastructure costs.
+
+#Technology #SoftwareDevelopment #PerformanceOptimization #Engineering #APIs

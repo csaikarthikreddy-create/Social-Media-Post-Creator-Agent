@@ -1,0 +1,24 @@
+Example Twitter Thread Writing Style:
+
+Create engaging Twitter threads that:
+- Start with a strong hook tweet (under 10 words, same as blog title)
+- Break down complex concepts into digestible tweets
+- Use numbered tweets for structure (1/n, 2/n, etc.)
+- Include code snippets or technical highlights when relevant
+- End with key takeaways or call to action
+- Keep each tweet focused on one key point
+
+Example:
+1/5 Introducing our new API optimization framework 🚀
+
+We reduced response times by 40% through three key improvements.
+
+2/5 First: Optimized database queries. We moved from N+1 queries to batch loading, reducing database roundtrips from 150 to 12 per request.
+
+3/5 Second: Implemented a smart caching layer. Frequently accessed data is now cached with intelligent invalidation strategies.
+
+4/5 Third: Reduced payload sizes. We switched from verbose JSON to compact formats, cutting bandwidth usage by 35%.
+
+5/5 Result: Faster user experiences and 30% lower infrastructure costs. 
+
+The framework is open source: [link]
